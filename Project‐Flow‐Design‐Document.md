@@ -17,7 +17,7 @@
 
 **Description:**  
 JU-Dine-Desk is a smart digital dining assistant designed for Jahangirnagar University (JU) that allows students, staff, and faculty to view dining menus, reserve meals, submit feedback, and receive notifications through a clean and accessible interface.
-![Dining Image](/university_canteen.jpg)
+[[/university_canteen.jpg]]
 ok
 welcome
 **Target Platform:**  
