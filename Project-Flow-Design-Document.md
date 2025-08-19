@@ -21,7 +21,7 @@ Jahangirnagar University, Bangladesh
 
 
 
-[[Asset/image/7.1.png]]
+[[Asset/Image/7.1.png]]
 This is the Dashboard for the chairman of the department to see an overview of the all active semesters in the department.
 
 # Assets
