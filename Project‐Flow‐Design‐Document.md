@@ -36,3 +36,4 @@ JU-Dine-Desk is a smart digital dining assistant designed for Jahangirnagar Univ
 ---
 
 ## 3. Project Flow Screens and Flow
+[[Asset/Image/7.3.png]]
