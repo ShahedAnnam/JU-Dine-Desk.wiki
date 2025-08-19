@@ -5,7 +5,7 @@ Contents to be added.
 ## Project Title
 ***
 ### Academia Class and Exam Tracking System
- ![Short_Logo](Asset\image\6.png)
+ ![Short_Logo](Asset\Image\6.png)
 
 ## Team Details
 ***
@@ -27,5 +27,5 @@ This is the Dashboard for the chairman of the department to see an overview of t
 # Assets
 
 * Logo of the Application
-[[Asset/image/7.3.png]]
+[[Asset/Image/7.3.png]]
 * Background image for kanban board
