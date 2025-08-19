@@ -27,5 +27,5 @@ This is the Dashboard for the chairman of the department to see an overview of t
 # Assets
 
 * Logo of the Application
-[[Asset/Image/7.3.png]]
+[[Asset/Image/Screenshot 2025-07-04 172212.png]]
 * Background image for kanban board
