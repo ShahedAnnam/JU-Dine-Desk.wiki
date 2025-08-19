@@ -37,4 +37,3 @@ welcome
 ---
 
 ## 3. Project Flow Screens and Flow
-[[Asset/Image/7.3.png]]
