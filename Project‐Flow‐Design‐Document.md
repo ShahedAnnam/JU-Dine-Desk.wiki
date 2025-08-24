@@ -40,7 +40,7 @@ welcome
 **Flow Example:**  
 `Splash → Main Menu → Login → Dashboard → (navigate to any feature screen) → Logout`
  
- [[Assests/Image/flowscreen]]
+ [[Assets/Image/flowscreen]]
 
  
 ## 4. User Interface
@@ -65,7 +65,7 @@ welcome
 - **UI:** Pie chart and ratings  
 - **Sound:** Notification tone for new feedback  
  
- [[Assests/Image/UserInterface]]
+ [[Assets/Image/UserInterface]]
 
 
 ---
